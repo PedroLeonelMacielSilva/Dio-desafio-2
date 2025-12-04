@@ -1,0 +1,250 @@
+@charset "Utf-08";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ============================================= */
+/* BASE */
+/* ============================================= */
+
+body {
+    background-color: rgba(0, 0, 0, 0.904);
+    color: white;
+}
+
+p {
+  font-size: 18px;
+}
+
+/* ============================================= */
+/* BANNER */
+/* ============================================= */
+
+.banner {
+    text-align: center;
+    background-image: url('imagens/banner.png');
+    background-color: rgba(4, 4, 168, 0.349);
+    background-blend-mode: multiply;
+    color: white;
+    padding: 40px 20px;
+}
+
+.banner img {
+  max-width: 250px;
+  width: 100%;
+  height: auto;
+}
+
+button {
+  margin-top: 10px;
+  background: linear-gradient(180deg, #1ea7ff, #006bbf);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 800;
+  padding: 10px 30px;
+  border: 3px solid #ffffff;
+  border-radius: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  box-shadow: 0 0 15px rgba(0, 195, 255, 0.8),
+              0 0 30px rgba(0, 150, 255, 0.6);
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 225, 255, 1),
+              0 0 40px rgba(0, 170, 255, 0.9);
+}
+
+/* ============================================= */
+/* COURSE CONTENT */
+/* ============================================= */
+
+section#course-content {
+  max-width: 850px;
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+section#course-content h2{
+  font-size: 25px;
+  color: rgb(1, 185, 185);
+  letter-spacing: 6px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+span {
+  color: aqua;
+}
+
+.modules-list {
+  display: flex;
+  flex-direction: column; 
+  gap: 15px;              
+  margin-top: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.module {
+  background-color: rgba(0, 0, 0, 0.555);   
+  color: white;                
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 18px;
+  max-width: 500px;
+  width: 100%;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid #007bff;
+}
+
+.module:hover {
+  background-color: #5f00ff;   
+  transform: translateY(-3px); 
+}
+
+/* ============================================= */
+/* TRANSFORM WORLD */
+/* ============================================= */
+
+#transform-world {
+  background-image: url('imagens/woman-code.png');
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  min-height: 50vh;
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;
+  text-align: left;
+
+  padding: 40px;
+  color: white;
+}
+
+#transform-world p {
+  font-size: 40px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.2;
+  max-width: 400px;
+}
+
+/* ============================================= */
+/* PROFESSIONAL CHALLENGES */
+/* ============================================= */
+
+#professional-challenges {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  text-align: center;
+  padding: 40px 20px;
+}
+
+#professional-challenges img {
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0;
+}
+
+section#professional-challenges h2 {
+  font-size: 25px;
+  max-width: 700px;
+  color: rgb(1, 185, 185);
+  letter-spacing: 6px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+#professional-challenges p {
+  max-width: 700px;
+}
+
+/* ============================================= */
+/* FOOTER */
+/* ============================================= */
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;    
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer p {
+  font-size: 18px;
+}
+
+footer a {
+  text-decoration: none;
+  color:#1ea7ff;
+}
+
+footer a:hover {
+  text-decoration: underline;
+  color:#5f00ff;
+  font-size: 19px;
+}
+
+/* ============================================= */
+/* RESPONSIVIDADE */
+/* ============================================= */
+
+/* 🔹 CELULARES */
+@media (max-width: 768px) {
+
+  p { font-size: 16px; }
+
+  #transform-world {
+    background-attachment: scroll; /* para evitar bug em celulares */
+    padding: 20px;
+  }
+
+  #transform-world p {
+    font-size: 28px;
+    max-width: 100%;
+  }
+
+  section#course-content h2,
+  section#professional-challenges h2 {
+    font-size: 20px;
+    letter-spacing: 3px;
+  }
+
+  .module {
+    font-size: 16px;
+  }
+
+  #professional-challenges {
+    min-height: auto;
+    margin-top: 40px;
+  }
+}
+
+/* 🔹 TABLET */
+@media (max-width: 1024px) {
+
+  .banner img {
+    max-width: 180px;
+  }
+
+  #transform-world p {
+    font-size: 34px;
+  }
+}
